@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+body {
+margin: 0;
+font-family: 'Poppins', sans-serif;
+min-height: 100vh;
+background: linear-gradient(-45deg, #667eea, #764ba2, #43cea2, #185a9d);
+background-size: 400% 400%;
+animation: gradientBG 12s ease infinite;
+}
+
+@keyframes gradientBG {
+0% { background-position: 0% 50%; }
+50% { background-position: 100% 50%; }
+100% { background-position: 0% 50%; }
+}
+
+.center-box {
+max-width: 420px;
+margin: 80px auto;
+background: rgba(255,255,255,0.95);
+padding: 30px;
+border-radius: 18px;
+box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+text-align: center;
+}
+
+.btn-custom {
+background: linear-gradient(45deg, #ff7a18, #ffb347);
+border: none;
+color: white;
+font-weight: 600;
+padding: 10px;
+border-radius: 10px;
+transition: 0.3s;
+}
+
+.btn-custom:hover {
+transform: scale(1.08);
+box-shadow: 0 0 15px #ffb347;
+}
+
+.card-test {
+border-radius: 20px;
+padding: 30px;
+color: white;
+background: linear-gradient(135deg, #1f4037, #99f2c8);
+transition: 0.4s ease;
+cursor: pointer;
+}
+
+.card-test:hover {
+transform: scale(1.05);
+box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+.progress-bar {
+background: linear-gradient(90deg, #ff512f, #dd2476);
+}
+
+#timer {
+font-size: 20px;
+font-weight: bold;
+color: #ff4757;
+}
